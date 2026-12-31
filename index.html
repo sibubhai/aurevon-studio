@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AUREVON Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#10131a;color:#f3f1ec;font:16px system-ui}main{max-width:1100px;margin:auto;padding:4vh 5%;display:grid;grid-template-columns:1.1fr 1fr;gap:6vw}header{color:#f5be70;font-weight:700;letter-spacing:.2em}h1{font:normal 48px Georgia;margin:1em 0 .5em}label,small,output{display:block;font-size:14px;color:#bbc4d2;margin:16px 0 8px}textarea,select,input,button{font:inherit;color:inherit;border:1px solid #394254;background:#1d2330;border-radius:9px;padding:12px}textarea{resize:vertical;width:100%;line-height:1.55}button{cursor:pointer;font-weight:600}button:hover{border-color:#efbf7b}#build{background:#f5be70;color:#171924;border:0;margin:24px 0 6px;width:100%}aside{text-align:center}canvas{background:#161a23;max-width:100%;max-height:74vh;border-radius:14px}input[type=range]{width:100%;accent-color:#f5be70}div{display:flex;gap:14px;align-items:center}select,input{width:100%}div label{flex:1}article{font-size:14px;color:#c6cfdb;padding-bottom:16px}p{line-height:1.55}a{color:#f5be70} @media(max-width:720px){main{display:block}h1{margin:20px 0}aside{margin:26px 0}}
+</style>
+<main>
+<section>
+<header>◇ AUREVON STUDIO</header>
+<h1>Story editor</h1>
+<label for="script">Script · one beat per line</label>
+<textarea id="script" rows="7">At the harbor, a courier found a sealed map.
+A line crossed the mountains and stopped at the fort.
+Inside the archive, the keeper unfolded a second map.
+Together, the two maps pointed back to the harbor.</textarea>
+<div><label>Style<select id="style"><option>History</option><option>Science</option><option>Stickman</option><option>Village</option><option>Mystery</option><option>Shorts</option><option>Cinema</option></select></label>
+<label>Seconds<input id="seconds" type="number" min="1" max="3600" placeholder="Auto"></label></div>
+<button id="build">Build preview</button>
+<output id="status" role="status"></output>
+<article id="shots"></article>
+<button id="save">Save script</button>
+<small>Local preview · Silent playback. Use the command line for MP4 and audio.</small>
+</section>
+<aside><canvas id="c" width="540" height="960"></canvas>
+<input type="range" id="seek" min="0" max="1" step=".01" value="0" aria-label="Timeline">
+<div><button id="play">Play</button><button id="rotate">Landscape</button><span id="clock"></span></div></aside>
+</main>
+<script type="module" src="editor.mjs"></script>
+</html>

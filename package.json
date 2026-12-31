@@ -1,0 +1,9 @@
+{
+  "name": "aurevon-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {"test": "node test_ensemble.mjs && node test_ensemble_sets.mjs"},
+  "devDependencies": {"playwright": "1.65.2"}
+}
