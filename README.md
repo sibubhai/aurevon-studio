@@ -1,5 +1,17 @@
 # AUREVON Studio
 
+## Windows production engine
+
+[Download the production source ZIP](https://github.com/sibubhai/aurevon-studio/raw/main/aurevon-production-source.zip) · 1,028 production files · MIT
+
+Extract the archive into a new folder. Read `production/README.md` for dependencies and local profile setup. Run `Launch_AUREVON_Studio.bat --check` from the production folder before opening Studio.
+
+The Cinematic dashboard supports automatic startup of the verified Windows VoiceBox 0.7.2 build, explicit Hindi or English selection, and pasted stories targeting up to 60 seconds. Actual duration follows the narration. Models, voice samples, private projects and credentials are excluded. Live narration requires a working local installation.
+
+SHA-256 of the ZIP is `aff4c8d5519f393bf466cdfba0786a5bc10ed78ed736c7c2e8104142c5640af9`.
+
+## Community editor
+
 A local animation editor for illustrated stories. Paste a script, preview a cast acting it out, then render an MP4 in portrait or landscape. Python plans the shots. Canvas draws the characters, sets, props and captions from the scene clock.
 
 **Community edition · MIT · Python 3.11+**
